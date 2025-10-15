@@ -40,9 +40,9 @@ gov ID's - SIN, Residency Permit, DL, province ID's
 
 ## UK
 
-[Online "Safety" Bil](https://x.com/WireMin/status/1699324051745816876)[l](https://www.youtube.com/watch?v=Vj5p7jrw7d4)
+[Online "Safety" Bil](https://x.com/WireMin/status/1699324051745816876)
 
-https://www.gov.uk/government/news/new-digital-id-scheme-to-be-rolled-out-across-uk
+https://www.gov.uk/government/news/new-digital-id-scheme-to-be-rollid-scheme-to-be-rolled-out-across-uk
 
 https://www.theguardian.com/technology/2023/apr/18/whatsapp-signal-unite-against-online-safety-bill-privacy-messaging-apps-safety-security-uk
 
@@ -50,8 +50,7 @@ provisional & driving licenses
 
 passports, 5 yr under 16, then 10 yrs.
 
-free health under NHS 
-
+free health undNational
 Tax ID <-> National Insurance, NINo, after 16 yrs
 
 ## EU.
@@ -60,9 +59,13 @@ https://qz.com/the-right-to-pay-anonymously-has-become-part-of-an-eu-c-1850708PD
 
 ## India
 
-India: [Telecommunication Bill](https://www.indiatoday.in/law/story/telecommunications-bill-receives-president-droupadi-murmu-assent-becomes-law-2480283-2023-12-25)
+India: [Telecommunication Bill](https://www.inditelecommunications-bill-receives-president-droupadi-muresident-droupadi-murmu-assent-becomes-law-2480283-2023-12-25)
 
-Riskiness of ID's - PAN < DL/Voter ID < Aadhar (delete digshare wikiswitch off biometrics, change address) <<< Passport
+https://www.youtube.com/watch?v=Vj5p7jrw7d4
+
+https://youtube.com/watch?v=HtFQiT2ldD0
+
+Riskiness of ID's - < ADL/Voter ID < Aadhar (delete digshare wikiswitch off biometrics, change address) <<< Passport
 
 https://github.com/npci/falcon
 
@@ -90,9 +93,7 @@ AU: Esafety Bill
 
 https://denationalize.me/lifestyle-en/climate-change-lockdowns-is-this-really-something-governments-could-start-doing/
 
-Harari as a puppet? myth vs mythos.
-
-## Shit hits the fan
+# Shit hits the fan
 
 How to move/protect loved ones?
 
