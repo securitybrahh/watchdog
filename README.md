@@ -1,4 +1,4 @@
-# Project Watchdog
+# Project WatchDog
 
 I document here the mitigations one can do in his/her jurisdictions to combat steps that destroy their basic human rights. I also sometimes document GOOD steps taken. 
 
