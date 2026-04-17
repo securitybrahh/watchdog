@@ -36,7 +36,7 @@ https://www.wipfli.com/insights/articles/tax-federal-court-holds-boi-reporting-r
 
 Restrictions in freedom due to "health risks", in bed with NZ, Aus.
 
-gov ID's - SIN, Residency Permit, DL, province ID's
+gov ID's - SIN, Residency Permit, DL, province ID's, Health Card
 
 ## UK
 
@@ -82,6 +82,8 @@ https://pixincreate.medium.com/delete-digilocker-account-the-hardway-4ee8758cd78
 share wiki manifesto
 
 ## China
+
+https://github.com/cirosantilli/china-dictatorship
 
 https://esim.holafly.com/en/esim-china/
 
